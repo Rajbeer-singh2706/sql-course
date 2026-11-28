@@ -25,3 +25,7 @@
 -- condition : variable operator value
 
 
+-- String we write in SIngle Quote : 'string data'
+-- Column Alias will be written in Double QUote : "Column Alias"
+-- DOnt do vice Versa
+

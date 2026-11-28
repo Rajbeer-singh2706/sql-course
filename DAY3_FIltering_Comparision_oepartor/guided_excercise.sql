@@ -1,15 +1,16 @@
 
---- Look before you filter 
+--- Step 1: Look before you filter 
 select * from customers;
-select distinct city from customers; -- delhi, Bengaluuru, Chennai, Hyderabad,Mumbai
-select distinct status from orders; -- pending, shipped, delivered, cancelled
+select distinct city from customers; -- delhi, Bengaluru, Chennai, Hyderabad,Mumbai
+select distinct status from orders;  -- pending, shipped, delivered, cancelled
 select distinct category from products;-- Home, Accessories, Electronics, Stationery
 
-
+-- 1. Comparision operators Examples
 -- Step 2: One condition
 --Text Equality
-select name, city from customers
-where city = 'Delhi';
+select 
+ name, city from customers
+WHERE city = 'Delhi';
 
 -- Numeric COmparision
 select 
@@ -32,6 +33,7 @@ select
 FROM orders
 where order_date >= '2025-01-01';
 
+--- LOGICAL OPERATORS Explanation Here 
 -- Step 5: AND 
 SELECT 
   order_id,
